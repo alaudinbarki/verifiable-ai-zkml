@@ -1,0 +1,18 @@
+{
+  "name": "verifiable-decision-demo",
+  "version": "0.1.0",
+  "description": "Prove ONE AI decision complied with its policy without revealing the inputs/model — the signed-attestation + commitment baseline you must prove insufficient before building real ZK. NOT zero-knowledge.",
+  "type": "module",
+  "bin": { "vdecision": "dist/cli.js" },
+  "files": ["dist", "README.md", "LICENSE"],
+  "scripts": {
+    "build": "tsc",
+    "test": "node --import tsx --test test/*.test.ts",
+    "prepublishOnly": "npm run build"
+  },
+  "engines": { "node": ">=18" },
+  "keywords": ["verifiable", "attestation", "commitment", "ai-decision", "zkml", "audit"],
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": { "@types/node": "^20.0.0", "tsx": "^4.19.0", "typescript": "^5.6.0" }
+}
